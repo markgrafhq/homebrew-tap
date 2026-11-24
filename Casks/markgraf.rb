@@ -1,8 +1,8 @@
 cask "markgraf" do
-  version "0.0.58"
-  sha256 "1116cdf5372c2e1fb34f136f1973ec8c7f83b583909fd2f1e37eb9d666575042"
+  version "0.0.60"
+  sha256 "6433d2aae2606345561085f32ec189694adc499c1dc74b105be37f16f50a83b1"
 
-  url "https://github.com/markgrafhq/homebrew-tap/releases/download/v0.0.58/markgraf-darwin-arm64.tar.gz"
+  url "https://github.com/markgrafhq/homebrew-tap/releases/download/v0.0.60/markgraf-darwin-arm64.tar.gz"
   name "markgraf"
   desc "Animated graph diagram editor and CLI"
   homepage "https://github.com/markgrafhq/homebrew-tap"
